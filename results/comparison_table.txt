@@ -1,0 +1,27 @@
+================================================================================
+CONTROLLER COMPARISON: PID vs Neural Network
+================================================================================
+
+Metric                              PID                  Neural Network      
+--------------------------------------------------------------------------------
+Success Rate (%)                    6.00                 4.00                
+Avg Final Distance (m)              1.4249               1.2580              
+Std Final Distance (m)              1.0742               0.9993              
+Avg Distance (m)                    1.6240               1.5783              
+Avg Control Effort                  16909.29             20266.72            
+Std Control Effort                  9145.00              6320.51             
+Avg Settling Time (steps)           131.33               127.00              
+
+================================================================================
+ANALYSIS
+================================================================================
+
+1. Success Rate:
+   PID achieves 2.00% higher success rate
+
+2. Control Effort:
+   PID uses 19.9% less control effort
+
+3. Settling Time:
+   Neural Network settles 4.3 steps faster
+
